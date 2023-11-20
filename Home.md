@@ -18,7 +18,7 @@
 #DIAGRAMA DE CLASSE UML
 
 <p align="center">
-<img height="420" src="https://i.imgur.com/zXSt4Tz.png">
+<img height="420" src="https://i.imgur.com/x9C3XTs.png">
 </p>
 
 # SOFTWARE VERSÃO MOBILE
