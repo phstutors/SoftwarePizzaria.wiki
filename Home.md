@@ -14,3 +14,12 @@
 <p align="center">
 <img height="420" src="https://i.imgur.com/jHd6l8y.png">
 </p>
+
+
+# SOFTWARE VERSÃO MOBILE
+
+<p align="center">
+<img height="420" src="https://i.imgur.com/L7n6jKa.png">
+</p>
+
+
