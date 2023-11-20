@@ -25,7 +25,7 @@
 
 ## LOGIN PAGE WIDGE
 <p align="center">
-<img height="420" src="src="https://i.imgur.com/CFz0FVF.png"">
+<img height="420" src="src="https://i.imgur.com/CFz0FVF.png">
 </p>
 
 ## HOME PAGE WIDGE
